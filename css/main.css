@@ -1,0 +1,265 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    scroll-behavior: smooth;
+    text-decoration: none;
+    font-family: sans-serif;
+}
+
+/* rubik-300 - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Rubik';
+    font-style: normal;
+    font-weight: 300;
+    src: url('../fonts/rubik-v31-latin-300.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* rubik-regular - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Rubik';
+    font-style: normal;
+    font-weight: 400;
+    src: url('../fonts/rubik-v31-latin-regular.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* rubik-500 - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Rubik';
+    font-style: normal;
+    font-weight: 500;
+    src: url('../fonts/rubik-v31-latin-500.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* rubik-700 - latin */
+@font-face {
+    font-display: swap;
+    /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Rubik';
+    font-style: normal;
+    font-weight: 700;
+    src: url('../fonts/rubik-v31-latin-700.woff2') format('woff2');
+    /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+.conteiner {
+    width: 1240px;
+    margin: 0 auto;
+}
+
+.height-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 32px;
+}
+
+.link {
+    color: rgba(117, 117, 117, 1);
+}
+
+a {
+    margin-left: 10px;
+}
+
+
+
+button {
+    border: none;
+    width: 110px;
+    height: 35px;
+    border-radius: 100px;
+    color: white;
+}
+
+.height-masuk {
+    background-color: initial;
+    color: black;
+}
+
+.height-daftar {
+    background-color: rgba(139, 172, 62, 1);
+
+}
+
+.salat-daftar-button {
+    background-color: rgba(139, 172, 62, 1);
+}
+
+.salat-div-button {
+    margin-top: 10px;
+}
+
+.salat {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+}
+
+.salat-about-button {
+    color: black;
+}
+
+.salat-img {
+    justify-content: start;
+}
+
+.info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+}
+
+.market-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+}
+
+.cupcace-img {
+    width: 60px;
+    height: 60px;
+    margin-left: 60px;
+}
+
+.cupcace {
+    background-color: rgba(240, 254, 235, 1);
+    border-radius: 10px;
+    width: 15%;
+    margin-top: 20px;
+}
+
+.pizza {
+    background-color: rgba(228, 237, 247, 0.826);
+    border-radius: 10px;
+    width: 15%;
+    margin-top: 20px;
+}
+
+.kebab {
+    background-color: rgba(228, 237, 247, 0.826);
+    border-radius: 10px;
+    width: 15%;
+    margin-top: 20px;
+}
+
+.Salmon {
+    background-color: rgba(249, 238, 243, 1);
+    border-radius: 10px;
+    width: 15%;
+    margin-top: 20px;
+}
+
+.Doughnut {
+    background-color: rgba(243, 247, 217, 1);
+    border-radius: 10px;
+    width: 15%;
+    margin-top: 20px;
+}
+
+.meal {
+    margin-left: 60px;
+}
+
+.prev {
+    align-items: center;
+    background-color: rgba(139, 172, 62, 1);
+    height: 50px;
+}
+
+.next {
+    align-items: center;
+    background-color: rgba(139, 172, 62, 1);
+    height: 50px;
+}
+
+.market-button {
+    margin-top: 50px;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    padding: 0;
+}
+
+.pizza-pp {
+    background-color: rgba(230, 243, 245, 1);
+    padding: 30px;
+    border-radius: 10px;
+    width: 15%;
+}
+
+.menu1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    column-gap: 20px;
+}
+
+.menu2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    column-gap: 20px;
+    margin-top: 20px;
+}
+
+.end-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+
+
+.end-img {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    padding: 0;
+    column-gap: 10px;
+
+}
+
+.end-footer {
+    column-gap: 50px;
+    margin-top: 150px;      
+    display: flex;
+    justify-content: space-between;
+
+}
+.end-nav a{
+    color: rgba(117, 117, 117, 1);
+    margin-top: 20px;
+}
+.end-nav{
+     margin-left: 109px;
+}
+.link-end{
+    margin-top: 50px;
+}
+.end-nav-about{
+width: 8%;
+}
+.end-nav-about a{
+  color: rgba(117, 117, 117, 1);
+  margin-top: 50px;
+}
+input{
+    border-radius: 10px;
+    margin-top: 25px;
+}
