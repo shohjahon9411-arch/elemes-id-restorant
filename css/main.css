@@ -50,12 +50,12 @@
     /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
 }
 
-.conteiner {
+.conteiners {
     width: 1240px;
     margin: 0 auto;
 }
 
-.height-wrapper {
+/* .height-wrapper {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -262,4 +262,4 @@ width: 8%;
 input{
     border-radius: 10px;
     margin-top: 25px;
-}
+} */
